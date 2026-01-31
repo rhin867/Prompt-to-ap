@@ -1,0 +1,7 @@
+{
+  "name": "JEE PDF-to-CBT Pro",
+  "description": "A high-performance JEE Main/Advanced preparation platform that converts PDF question papers into authentic NTA-style Computer Based Tests (CBT) with deep performance analysis and AI mentoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
